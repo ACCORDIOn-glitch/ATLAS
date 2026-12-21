@@ -8,7 +8,7 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "department-attendance"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "5f1f2201-b5e6-452c-9f01-6a108cd228ac"
 
 # Required secret (set in Cloudflare dashboard or via CLI, never commit it):
 #   wrangler pages secret put TOKEN_SECRET
