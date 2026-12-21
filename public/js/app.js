@@ -396,3 +396,30 @@ function governorDashboard(token, tab = "overview", sessionId = null) {
 $("#governor-link").onclick = (e) => { e.preventDefault(); governorHome(); };
 $("#lecturer-link").onclick = (e) => { e.preventDefault(); lecturerHome(); };
 studentHome();
+
+/* PWA: service worker + install prompt (discreet footer button). */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+}
+(() => {
+  const btn = document.querySelector("#install-btn");
+  const hint = document.querySelector("#ios-install-hint");
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  if (standalone) return;
+  let deferred = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferred = e;
+    if (btn) btn.hidden = false;
+  });
+  if (btn) btn.onclick = async () => {
+    if (!deferred) return;
+    deferred.prompt();
+    await deferred.userChoice.catch(() => {});
+    deferred = null;
+    btn.hidden = true;
+  };
+  window.addEventListener("appinstalled", () => { if (btn) btn.hidden = true; if (hint) hint.hidden = true; });
+  const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  if (isIos && hint) hint.hidden = false;
+})();

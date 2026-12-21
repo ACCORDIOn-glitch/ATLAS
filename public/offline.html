@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6b3a">
+<title>Department Attendance — Offline</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#eef2ef;color:#1c2420;display:grid;place-items:center;min-height:100vh;padding:20px;box-sizing:border-box}
+.card{background:#fff;border:1px solid #d8e0da;border-radius:18px;padding:28px 22px;max-width:380px;text-align:center;box-shadow:0 14px 28px rgba(20,50,35,.12)}
+.emblem{width:64px;height:64px;margin:0 auto 14px;border-radius:18px;display:grid;place-items:center;font-size:34px;font-weight:800;color:#fff;background:linear-gradient(145deg,#17b96b,#0b6b3a)}
+h1{font-size:20px;margin:0 0 8px}p{color:#5b6570;margin:0 0 18px}
+button{background:linear-gradient(160deg,#12a15c,#0b6b3a);color:#fff;border:0;border-radius:12px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="emblem">✓</div>
+  <h1>You are offline</h1>
+  <p>Department Attendance needs internet to mark or view attendance. Reconnect and try again.</p>
+  <button onclick="location.reload()">Retry</button>
+</div>
+</body>
+</html>

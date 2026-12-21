@@ -3,7 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b6b3a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Attendance">
 <title>Department Attendance — Financial Technology, FUTA</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
 <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
@@ -16,6 +24,8 @@
 <footer class="footer">
   <span>Financial Technology, FUTA</span>
   <span class="footer-links">
+    <button id="install-btn" class="install-btn" hidden>Install app</button>
+    <span id="ios-install-hint" class="ios-hint" hidden>To install: tap Share, then “Add to Home Screen”</span>
     <a href="#" id="lecturer-link">Lecturer login</a>
     <a href="#" id="governor-link">Governor login</a>
   </span>

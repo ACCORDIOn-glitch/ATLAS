@@ -53,3 +53,7 @@ canvas.pad{width:100%;height:180px;background:#fff;border:2px dashed #b9c8be;bor
 #toast.show{transform:translate(-50%,0)}
 .shake{animation:shake .4s}@keyframes shake{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 @media(max-width:560px){.code{font-size:42px}.brand small{display:none}}
+.install-btn{background:linear-gradient(160deg,var(--green2),var(--green));color:#fff;border:0;border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 3px 0 #084d2a}
+.ios-hint{color:var(--gray)}
+.footer{flex-wrap:wrap;align-items:center}
+.footer-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
