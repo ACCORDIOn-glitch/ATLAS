@@ -93,7 +93,7 @@ function studentHome() {
 }
 
 function studentLogin() {
-  app.innerHTML = `<section class="card"><h1>Student login</h1><div id="msg"></div>
+  app.innerHTML = `<div class="hero-title">Present<br><em>in class.</em></div><div class="hero-sub">Financial Technology · FUTA</div><section class="card"><h1>Student login</h1><div id="msg"></div>
     <label>Matric number</label><input id="matric" autocomplete="username" placeholder="e.g. FST/24/1234">
     <label>4-digit PIN</label><input id="pin" type="password" inputmode="numeric" maxlength="4">
     <p></p><button class="big" id="login">Log in</button>
@@ -163,7 +163,7 @@ function lecturerHome() {
   setNav([{ id: "s", label: "Student site", fn: studentHome },
     ...(me ? [{ id: "o", label: "Log out", fn: () => { store.set("lecturer", null); lecturerHome(); } }] : [])]);
   if (me) return lecturerDashboard(me);
-  app.innerHTML = `<section class="card"><h1>Lecturer login</h1><div id="msg"></div>
+  app.innerHTML = `<div class="hero-title">Present<br><em>in class.</em></div><div class="hero-sub">Financial Technology · FUTA</div><section class="card"><h1>Lecturer login</h1><div id="msg"></div>
     <label>Your login code</label><input id="code" type="password" autocomplete="current-password">
     <p></p><button class="big" id="login">Log in</button>
     <p class="muted">New lecturer? <a href="#" id="to-register">Create your account</a></p></section>`;
@@ -219,7 +219,7 @@ async function governorHome() {
     ...(token ? [{ id: "o", label: "Log out", fn: () => { store.set("governor", null); governorHome(); } }] : [])]);
   if (token) return governorDashboard(token);
   const { pin_set } = await api("governor/status").catch(() => ({ pin_set: true }));
-  app.innerHTML = `<section class="card"><h1>${pin_set ? "Governor login" : "Set governor PIN"}</h1><div id="msg"></div>
+  app.innerHTML = `<div class="hero-title">Present<br><em>in class.</em></div><div class="hero-sub">Financial Technology · FUTA</div><section class="card"><h1>${pin_set ? "Governor login" : "Set governor PIN"}</h1><div id="msg"></div>
     <label>${pin_set ? "Governor PIN" : "Create a 6–8 digit PIN (do this before sharing the link)"}</label>
     <input id="pin" type="password" inputmode="numeric" maxlength="8">
     <p></p><button class="big" id="go">${pin_set ? "Log in" : "Set PIN and continue"}</button></section>`;

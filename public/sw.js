@@ -1,12 +1,13 @@
 /* Department Attendance service worker.
    App shell: cache-first. API: network-only (attendance data is never cached). */
-const CACHE = "attendance-shell-v1";
+const CACHE = "attendance-shell-v2";
 const SHELL = [
   "/",
   "/index.html",
   "/offline.html",
   "/css/style.css",
   "/js/app.js",
+  "/js/hero3d.js",
   "/manifest.webmanifest",
   "/icons/icon.svg",
   "/icons/icon-192.png",
