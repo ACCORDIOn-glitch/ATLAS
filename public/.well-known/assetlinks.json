@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.futa.departmentattendance",
+        "sha256_cert_fingerprints": ["DC:FA:60:C3:29:A8:2A:D1:1F:8E:4A:F5:32:0B:1D:27:4F:6D:6A:43:09:3F:5E:61:87:98:6F:F7:22:80:29:C3"]
+      }
+    }]
