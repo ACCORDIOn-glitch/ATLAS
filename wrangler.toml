@@ -2,9 +2,7 @@ name = "department-attendance"
 compatibility_date = "2026-12-21"
 pages_build_output_dir = "public"
 
-# D1 database binding. After creating the database (see README),
-# replace database_id with the id printed by:
-#   wrangler d1 create department-attendance
+# D1 database binding (database created in Cloudflare dashboard).
 [[d1_databases]]
 binding = "DB"
 database_name = "department-attendance"
