@@ -1,0 +1,15 @@
+name = "department-attendance"
+compatibility_date = "2026-12-21"
+pages_build_output_dir = "public"
+
+# D1 database binding. After creating the database (see README),
+# replace database_id with the id printed by:
+#   wrangler d1 create department-attendance
+[[d1_databases]]
+binding = "DB"
+database_name = "department-attendance"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+# Required secret (set in Cloudflare dashboard or via CLI, never commit it):
+#   wrangler pages secret put TOKEN_SECRET
+# Generate one with: openssl rand -hex 32
